@@ -1,5 +1,7 @@
 # Drug Marketing Campaign Strategy Analysis (NZT-48)
 
+![Dashboard Preview](dashboard_preview.png)
+
 ## 📌 Project Overview
 This project provides a data-driven evaluation of the marketing strategy for **NZT-48**, a flagship pharmaceutical drug used to treat chronic Lyme disease. The goal is to quantify the effectiveness of three distinct marketing strategies and assess the commercial impact of a new competitor's entry into the market in mid-2015.
 
