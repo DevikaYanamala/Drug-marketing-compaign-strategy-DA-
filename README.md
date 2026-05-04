@@ -22,6 +22,7 @@ This project provides a data-driven evaluation of the marketing strategy for **N
 ## 📂 Repository Structure
 -   `analysis.py`: End-to-end Python script for data cleaning, EDA, and statistical modeling.
 -   `data_drug.csv`: Raw transactional and marketing activity data.
+-   `NZT-48_Marketing_Brief.docx`: The original business challenge and dataset description.
 -   `processed_drug_data.csv`: Cleaned dataset with engineered features (Trend, Post-Competitor indicators).
 -   `attribution_results.csv`: Final dollar-value attribution for each strategy.
 -   `sales_trend.png`: Visualization of sales over time with the competitor entry marker.
